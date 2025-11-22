@@ -1,0 +1,110 @@
+.footer {
+    background-color: var(--color-primary);
+    color: #fff;
+    padding: var(--spacing-xl) 0 var(--spacing-lg);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: var(--spacing-lg);
+    margin-bottom: var(--spacing-xl);
+}
+
+.logo {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-secondary);
+}
+
+.tagline {
+    color: var(--color-text-muted);
+    /* Need to check contrast on dark bg */
+    color: #94a3b8;
+    /* Light slate for dark bg */
+    margin-bottom: var(--spacing-md);
+}
+
+.socials {
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+.socials a {
+    color: #fff;
+    transition: color 0.2s;
+}
+
+.socials a:hover {
+    color: var(--color-secondary);
+}
+
+.links h4,
+.contact h4 {
+    color: #fff;
+    margin-bottom: var(--spacing-md);
+    font-size: 1.1rem;
+}
+
+.links ul,
+.contact ul {
+    list-style: none;
+}
+
+.links li {
+    margin-bottom: var(--spacing-sm);
+}
+
+.links a {
+    color: #cbd5e1;
+    transition: color 0.2s;
+}
+
+.links a:hover {
+    color: var(--color-secondary);
+}
+
+.contact li {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-md);
+    color: #cbd5e1;
+}
+
+.bottom {
+    border-top: 1px solid #334155;
+    padding-top: var(--spacing-lg);
+    display: flex;
+    justify-content: space-between;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.legal {
+    display: flex;
+    gap: var(--spacing-md);
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bottom {
+        flex-direction: column;
+        gap: var(--spacing-md);
+        text-align: center;
+    }
+
+    .legal {
+        justify-content: center;
+    }
+}
